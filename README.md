@@ -7,7 +7,7 @@
   Kubernetes Goat
 </h1>
 <p align="center">
-    ✨ The Kubernetes Goat is designed to be an intentionally vulnerable cluster environment to learn and practice Kubernetes security 🚀
+    ✨ The Kubernetes Goat is designed to be an intentionally vulnerable cluster environment to learn and practice Kubernetes security!!🚀
 </p>
 
 <p align="center">
